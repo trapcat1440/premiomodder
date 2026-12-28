@@ -1,1 +1,1010 @@
-<img src="https://i.imghippo.com/files/ORGa7507tUo.png" alt="dYc3248wo" />
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PremioModder Fashion House — Commercial Retail Dossier</title>
+  <style>
+    :root {
+      --bg-paper: #f4f3ef;
+      --bg-card: #ffffff;
+      --ink-black: #0e0e0e;
+      --ink-muted: #525252;
+      --accent-rust: #8f2d24;
+      --border-strong: #141414;
+      --border-light: #d6d4ce;
+      --font-sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+      --font-mono: "Courier New", Courier, monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #1c1c1c;
+      color: var(--ink-black);
+      font-family: var(--font-sans);
+      line-height: 1.45;
+      -webkit-font-smoothing: antialiased;
+      padding: 32px 16px 64px;
+    }
+
+    /* Print Action Bar (Hidden in PDF/Print) */
+    .toolbar {
+      max-width: 900px;
+      margin: 0 auto 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: #e5e5e5;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .toolbar button {
+      background: #ffffff;
+      color: #0e0e0e;
+      border: 1px solid #ffffff;
+      padding: 10px 18px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .toolbar button:hover {
+      background: var(--accent-rust);
+      border-color: var(--accent-rust);
+      color: #ffffff;
+    }
+
+    /* Dossier Page Container */
+    .page {
+      max-width: 900px;
+      min-height: 1165px;
+      margin: 0 auto 32px;
+      background: var(--bg-paper);
+      border: 1px solid var(--border-strong);
+      padding: 36px 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+
+    /* Top Archival Header */
+    .header-grid {
+      display: grid;
+      grid-template-columns: 76px 1fr 120px;
+      border: 2px solid var(--border-strong);
+      background: var(--bg-card);
+      margin-bottom: 16px;
+    }
+
+    .logo-box {
+      background: var(--ink-black);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 26px;
+      letter-spacing: -0.04em;
+      border-right: 2px solid var(--border-strong);
+    }
+
+    .brand-title-box {
+      padding: 10px 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .brand-title-box h1 {
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .brand-title-box .tagline {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    .brand-title-box .links {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      margin-top: 4px;
+      color: var(--ink-black);
+    }
+
+    .page-meta {
+      border-left: 2px solid var(--border-strong);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      background: var(--bg-paper);
+      padding: 8px;
+      text-align: center;
+    }
+
+    /* Subheader Strip */
+    .sub-strip {
+      border: 1.5px solid var(--border-strong);
+      background: var(--ink-black);
+      color: #ffffff;
+      padding: 8px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+
+    /* Section Headings */
+    .section-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      border-bottom: 2px solid var(--border-strong);
+      padding-bottom: 6px;
+      margin-top: 18px;
+      margin-bottom: 14px;
+    }
+
+    .section-header h2 {
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .section-header span {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+    }
+
+    /* Stitched Label Callout Box */
+    .stitched-box {
+      border: 1.5px solid var(--border-strong);
+      padding: 5px;
+      background: var(--bg-card);
+      margin-bottom: 20px;
+    }
+
+    .stitched-inner {
+      border: 1px dashed var(--border-strong);
+      padding: 16px 18px;
+    }
+
+    .stitched-inner .label-tag {
+      display: inline-block;
+      background: var(--ink-black);
+      color: #ffffff;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      letter-spacing: 0.12em;
+      padding: 3px 8px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .stitched-inner p {
+      font-size: 13px;
+      color: #222222;
+      margin-bottom: 8px;
+    }
+
+    .stitched-inner p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* 3-Up Apparel Showcase Grid */
+    .garment-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    .garment-card {
+      border: 1.5px solid var(--border-strong);
+      background: var(--bg-card);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .garment-img-wrap {
+      aspect-ratio: 3 / 4;
+      background: #e6e5e2;
+      border-bottom: 1.5px solid var(--border-strong);
+      overflow: hidden;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .garment-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .img-placeholder-note {
+      position: absolute;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: #666;
+      text-align: center;
+      padding: 12px;
+      text-transform: uppercase;
+      pointer-events: none;
+    }
+
+    .garment-info {
+      padding: 10px 12px;
+    }
+
+    .garment-sku {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--accent-rust);
+      letter-spacing: 0.08em;
+    }
+
+    .garment-name {
+      font-size: 13px;
+      font-weight: 800;
+      text-transform: uppercase;
+      margin: 2px 0 4px;
+    }
+
+    .garment-desc {
+      font-size: 11px;
+      color: var(--ink-muted);
+      line-height: 1.35;
+    }
+
+    /* Two-Column Operational Cards */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+
+    .panel {
+      border: 1.5px solid var(--border-strong);
+      background: var(--bg-card);
+      padding: 14px 16px;
+    }
+
+    .panel h3 {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      border-bottom: 1px solid var(--border-light);
+      padding-bottom: 6px;
+      margin-bottom: 10px;
+    }
+
+    .panel ul {
+      list-style: none;
+      font-size: 12px;
+    }
+
+    .panel ul li {
+      position: relative;
+      padding-left: 14px;
+      margin-bottom: 7px;
+      color: #222222;
+    }
+
+    .panel ul li::before {
+      content: "■";
+      position: absolute;
+      left: 0;
+      top: 1px;
+      font-size: 8px;
+      color: var(--ink-black);
+    }
+
+    .panel ul li strong {
+      color: var(--ink-black);
+    }
+
+    /* Technical Tables */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--bg-card);
+      border: 1.5px solid var(--border-strong);
+      margin-bottom: 18px;
+      font-size: 11.5px;
+    }
+
+    th {
+      background: var(--ink-black);
+      color: #ffffff;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      text-align: left;
+      padding: 8px 10px;
+      border: 1px solid var(--border-strong);
+    }
+
+    td {
+      padding: 8px 10px;
+      border: 1px solid var(--border-light);
+      vertical-align: top;
+    }
+
+    tr:nth-child(even) td {
+      background: #faf9f6;
+    }
+
+    .num {
+      font-family: var(--font-mono);
+      white-space: nowrap;
+    }
+
+    .badge-alert {
+      display: inline-block;
+      background: var(--accent-rust);
+      color: #ffffff;
+      font-family: var(--font-mono);
+      font-size: 9.5px;
+      font-weight: 700;
+      padding: 2px 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    /* Brand Identity / Tag Strip */
+    .identity-strip {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      border: 1.5px solid var(--border-strong);
+      background: var(--bg-card);
+      margin-bottom: 18px;
+    }
+
+    .identity-img {
+      border-right: 1.5px solid var(--border-strong);
+      background: #f0efe9;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      min-height: 150px;
+      position: relative;
+    }
+
+    .identity-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .identity-copy {
+      padding: 14px 16px;
+      font-size: 12px;
+    }
+
+    .identity-copy h3 {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 8px;
+    }
+
+    /* Technical Production Sheets Page */
+    .techpack-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin-bottom: 16px;
+    }
+
+    .techpack-card {
+      border: 1.5px solid var(--border-strong);
+      background: var(--bg-card);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .techpack-img-wrap {
+      aspect-ratio: 3 / 4;
+      background: #ebeae6;
+      border-bottom: 1.5px solid var(--border-strong);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .techpack-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .techpack-caption {
+      padding: 12px 14px;
+    }
+
+    .techpack-caption .cap-title {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .techpack-caption p {
+      font-size: 11px;
+      color: var(--ink-muted);
+    }
+
+    /* Page Footer */
+    .page-footer {
+      border-top: 1.5px solid var(--border-strong);
+      padding-top: 10px;
+      margin-top: 16px;
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    /* Print Styling */
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+
+      .no-print {
+        display: none !important;
+      }
+
+      .page {
+        margin: 0;
+        border: none;
+        box-shadow: none;
+        width: 100%;
+        max-width: none;
+        min-height: 100vh;
+        padding: 24px 28px;
+        break-after: page;
+        page-break-after: always;
+      }
+
+      .page:last-of-type {
+        break-after: auto;
+        page-break-after: auto;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .page {
+        padding: 20px;
+        min-height: auto;
+      }
+      .header-grid,
+      .garment-grid,
+      .two-col,
+      .identity-strip,
+      .techpack-grid {
+        grid-template-columns: 1fr;
+      }
+      .logo-box,
+      .page-meta,
+      .identity-img {
+        border: none;
+        border-bottom: 1.5px solid var(--border-strong);
+        padding: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Screen-Only Action Bar -->
+  <div class="toolbar no-print">
+    <span>PremioModder Fashion House // Wholesale &amp; Retail Dossier</span>
+    <button onclick="window.print()">Print / Save as PDF</button>
+  </div>
+
+  <!-- =========================================================
+       PAGE 1: COVER, APPAREL SHOWCASE & BRAND ARCHITECTURE
+  ========================================================== -->
+  <section class="page">
+    <div>
+      <header class="header-grid">
+        <div class="logo-box"><img src="https://i.imghippo.com/files/ORGa7507tUo.png" alt="dYc3248wo" width="100"/>®</div>
+        <div class="brand-title-box">
+          <h1>PremioModder Fashion House</h1>
+          <div class="tagline">BORN AGAINST ORDINARY — French Contemporary Label</div>
+          <div class="links">premiomodderfashionhouse.com &nbsp;|&nbsp; instagram.com/collection_lss
+          |&nbsp; nftlss.co
+          </div>
+        </div>
+        <div class="page-meta">
+          <span>DOSSIER</span>
+          <span>PAGE 1 OF 4</span>
+        </div>
+      </header>
+
+      <div class="sub-strip">
+        <span>COMMERCIAL RETAIL PRESENTATION — BUYER &amp; PARTNER BRIEF</span>
+        <span>SEASON: CORE CAPSULE 01</span>
+      </div>
+
+      <!-- Executive Positioning -->
+      <div class="stitched-box">
+        <div class="stitched-inner">
+          <div class="label-tag">Brand Positioning &amp; Commercial Thesis</div>
+          <p>
+            <strong>PremioModder (pronounced *prehmio)</strong> is an private french contemporary label engineered for curated boutiques and retail fashion houses.
+          </p>
+          <p>
+            This dossier outlines our cut-and-sew production standards, wholesale channel architecture, retail place management framework, unit-level margin projections, and factory technical specifications for the board members.
+          </p>
+        </div>
+      </div>
+
+      <!-- 3-Up Apparel Showcase -->
+      <div class="section-header">
+        <h2>Core Capsule Garment Lineup</h2>
+        <span>3 Hero SKUs // </span>
+      </div>
+
+      <div class="garment-grid">
+        <article class="garment-card">
+          <div class="garment-img-wrap">
+            <img src="images/cap-model.jpg" alt="PM-CAP-01 6-Panel Distressed Trucker Cap" onerror="this.style.display='none'" />
+            <span class="img-placeholder-note">Place: images/cap-model.jpg</span>
+          </div>
+          <div class="garment-info">
+            <div class="garment-sku">STYLE NO. PM-CAP-01</div>
+            <div class="garment-name">6-Panel Distressed Trucker Cap</div>
+            <div class="garment-desc">50% Polyester / 50% Elastane dusty-blue front, navy mesh back, raw-edge taupe suede C-patch, hand-painted rust-red block, frayed brim.</div>
+          </div>
+        </article>
+
+        <article class="garment-card">
+          <div class="garment-img-wrap">
+            <img src="images/e-top.jpg" alt="PM-TOP-01 Black Distressed E Top" onerror="this.style.display='none'" />
+            <span class="img-placeholder-note">Place: images/e-top.jpg</span>
+          </div>
+          <div class="garment-info">
+            <div class="garment-sku">STYLE NO. PM-TOP-01</div>
+            <div class="garment-name">Black Distressed "E" Top</div>
+            <div class="garment-desc">Heavyweight matte black cotton jersey (71 × 56 cm). Physical appliqué "E" chest artwork (16 × 19 cm) with black tape-style trim &amp; red accent.</div>
+          </div>
+        </article>
+
+        <article class="garment-card">
+          <div class="garment-img-wrap">
+            <img src="images/denim-jeans.jpg" alt="PM-DNM-01 Distressed Denim Jeans" onerror="this.style.display='none'" />
+            <span class="img-placeholder-note">Place: images/denim-jeans.jpg</span>
+          </div>
+          <div class="garment-info">
+            <div class="garment-sku">STYLE NO. PM-DNM-01</div>
+            <div class="garment-name">Distressed Denim Jeans</div>
+            <div class="garment-desc">Washed light-blue 5-pocket denim. Bleached knee rip, vertical stenciled black graphic, physical black back-pocket patch, raw frayed hem.</div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Quick Retail Highlights -->
+      <div class="two-col">
+        <div class="panel">
+          <h3>Why It Converts On The Floor</h3>
+          <ul>
+            <li><strong>Tactile Differentiation:</strong> Physical appliqué and raw textures command higher perceived value than printed tees.</li>
+            <li><strong>Cohesive Capsule Styling:</strong> Headwear, tops, and denim are color-keyed to cross-sell as complete outfits.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Woven Hardware &amp; Packaging</h3>
+          <ul>
+            <li><strong>Interior Identity:</strong> Custom black-and-white woven PM ribbon neck/interior labels &amp; Finer's Collection trims.</li>
+            <li><strong>Retail-Ready Tagging:</strong> Industrial ID-badge hangtags with barcode numbering for instant POS intake.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <footer class="page-footer">
+      <span>PremioModder Fashion House — Confidential Retail Brief</span>
+      <span>premiomodderfashionhouse.com</span>
+    </footer>
+  </section>
+
+  <!-- =========================================================
+       PAGE 2: 01 PRODUCTION & 02 SALES STRATEGY
+  ========================================================== -->
+  <section class="page">
+    <div>
+      <header class="header-grid">
+        <div class="logo-box">PM</div>
+        <div class="brand-title-box">
+          <h1>PremioModder Fashion House</h1>
+          <div class="tagline">PRODUCTION ARCHITECTURE &amp; COMMERCIAL SALES STRATEGY</div>
+          <div class="links">premiomodderfashionhouse.com &nbsp;|&nbsp; instagram.com/collection_lss</div>
+        </div>
+        <div class="page-meta">
+          <span>DOSSIER</span>
+          <span>PAGE 2 OF 4</span>
+        </div>
+      </header>
+
+      <!-- SECTION 01: PRODUCTION -->
+      <div class="section-header">
+        <h2>01. Production &amp; Supply Chain</h2>
+        <span>Cut-and-Sew // Artisanal QC</span>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Style No.</th>
+            <th>Garment</th>
+            <th>Fabrication &amp; Finish</th>
+            <th>Physical Artwork Spec</th>
+            <th>MOQ / Lead Time</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="num"><strong>PM-CAP-01</strong></td>
+            <td>6-Panel Trucker Cap</td>
+            <td>50% Poly / 50% Elastane (Dusty Blue) + 100% Poly Navy Mesh</td>
+            <td>Raw-edge beige suede patch + hand-painted rust-red block</td>
+            <td class="num">50–100 units<br />30–40 days</td>
+          </tr>
+          <tr>
+            <td class="num"><strong>PM-TOP-01</strong></td>
+            <td>Black Distressed "E" Top</td>
+            <td>Heavyweight Cotton Jersey — Matte Black Finish</td>
+            <td><span class="badge-alert">No DTG</span> Physical appliqué "E" (16×19 cm) + tape-style trim</td>
+            <td class="num">50–100 units<br />25–35 days</td>
+          </tr>
+          <tr>
+            <td class="num"><strong>PM-DNM-01</strong></td>
+            <td>Distressed Denim Jeans</td>
+            <td>Washed Light-Blue Cotton Denim — Bleached &amp; Distressed</td>
+            <td>Physical black pocket patch, stenciled leg graphic, bleach rip</td>
+            <td class="num">50–100 units<br />35–45 days</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="two-col">
+        <div class="panel">
+          <h3>Manufacturing &amp; Sourcing Protocol</h3>
+          <ul>
+            <li><strong>Small-Batch Agility:</strong> Hybrid model pairing Los Angeles cut-and-sew sample workshops for rapid prototyping with vetted low-MOQ OEM factories for bulk runs.</li>
+            <li><strong>Physical Finishing Mandate:</strong> Every factory PO strictly forbids digital DTG substitution; patches, washes, and trims are approved via pre-production (PP) golden samples.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Quality Control Checkpoints</h3>
+          <ul>
+            <li><strong>Pre-Cut Fabric Audit:</strong> GSM weight, dye-lot consistency, and matte-black finish verification prior to cutting.</li>
+            <li><strong>Post-Application Inspection:</strong> Stitch tension on suede/black patches, fray-stop reinforcement on raw hems, and 100% garment measurement tolerance check (±1 cm).</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- SECTION 02: SALES STRATEGY -->
+      <div class="section-header">
+        <h2>02. Sales Strategy &amp; Channel Architecture</h2>
+        <span>Wholesale // DTC // Drop Cadence</span>
+      </div>
+
+      <div class="two-col">
+        <div class="panel">
+          <h3>Target Revenue Channel Mix</h3>
+          <ul>
+            <li><strong>Wholesale Retail Partners (55%):</strong> Curated independent streetwear boutiques, concept stores, and select multi-brand showrooms.</li>
+            <li><strong>Direct-to-Consumer (35%):</strong> Flagship storefront at <em>premiomodderfashionhouse.com</em> driving brand equity and full-margin sales.</li>
+            <li><strong>Pop-Ups &amp; Capsule Events (10%):</strong> High-impact weekend installations in Los Angeles and key metro markets to build local demand for stockists.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Commercial Wholesale Terms</h3>
+          <ul>
+            <li><strong>Opening Order Minimum:</strong> 18 units mixed across styles (or 6 units per style per colorway).</li>
+            <li><strong>Standard Size Run:</strong> 1-2-2-1 ratio across S / M / L / XL for tops; adjustable OSFA for headwear.</li>
+            <li><strong>Payment &amp; Fulfillment:</strong> 50% deposit upon PO confirmation, 50% prior to dispatch (Net-30 available for repeat Tier-1 accounts).</li>
+            <li><strong>Drop Cadence:</strong> 4 disciplined quarterly capsules per year to protect scarcity and full-price sell-through.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="stitched-box">
+        <div class="stitched-inner">
+          <div class="label-tag">Marketing &amp; Sell-Through Support for Stockists</div>
+          <p>
+            Every retail partner receives a ready-to-post <strong>Campaign Media Kit</strong>: dark vintage VHS-grain editorial reels, unwatermarked studio packshots, on-model lookbook photography, and co-branded Instagram launch tagging via <strong>@collection_lss</strong> to drive immediate foot traffic on drop day.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <footer class="page-footer">
+      <span>PremioModder Fashion House — Production &amp; Sales</span>
+      <span>premiomodderfashionhouse.com</span>
+    </footer>
+  </section>
+
+  <!-- =========================================================
+       PAGE 3: 03 RETAIL STORES & PLACE MANAGEMENT + 04 MARGINS
+  ========================================================== -->
+  <section class="page">
+    <div>
+      <header class="header-grid">
+        <div class="logo-box">PM</div>
+        <div class="brand-title-box">
+          <h1>PremioModder Fashion House</h1>
+          <div class="tagline">RETAIL PLACE MANAGEMENT &amp; MARGIN PROJECTIONS</div>
+          <div class="links">premiomodderfashionhouse.com &nbsp;|&nbsp; instagram.com/collection_lss</div>
+        </div>
+        <div class="page-meta">
+          <span>DOSSIER</span>
+          <span>PAGE 3 OF 4</span>
+        </div>
+      </header>
+
+      <!-- SECTION 03: RETAIL STORES & PLACE MANAGEMENT -->
+      <div class="section-header">
+        <h2>03. Retail Stores &amp; Place Management</h2>
+        <span>Distribution // Merchandising // Territory</span>
+      </div>
+
+      <div class="two-col">
+        <div class="panel">
+          <h3>Store Tiering &amp; Territory Protection</h3>
+          <ul>
+            <li><strong>Tier 1 (Concept &amp; Luxury Streetwear):</strong> Priority access to limited hand-finished capsules and exclusive colorways.</li>
+            <li><strong>Tier 2 (Independent Lifestyle Boutiques):</strong> Core capsule assortment (caps, tees, denim) with fast-turn reorder availability.</li>
+            <li><strong>Radius Exclusivity:</strong> Protected neighborhood/zip-code radius for active accounts to prevent local price erosion.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>In-Store Merchandising Guidelines</h3>
+          <ul>
+            <li><strong>Fixture &amp; Lighting:</strong> Matte-black racks or raw concrete tables under directional warm/neutral spotlighting to accentuate distressed surfaces.</li>
+            <li><strong>Capsule Presentation:</strong> Merchandised as a tight vertical story—cap displayed face-out beside the Matte Black "E" Top and bleached denim.</li>
+            <li><strong>Sell-Through Reviews:</strong> 30-day check-ins to track top-performing sizes and trigger restocks before stockouts.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Garment Trim / Labeling Identity -->
+      <div class="identity-strip">
+        <div class="identity-img">
+          <img src="images/logos-tags.jpg" alt="PremioModder Logos and Clothing Tag System" onerror="this.style.display='none'" />
+          <span class="img-placeholder-note">Place: images/logos-tags.jpg</span>
+        </div>
+        <div class="identity-copy">
+          <h3>In-Store Hardware, Hangtags &amp; Brand Architecture</h3>
+          <p style="margin-bottom: 6px;">
+            Every unit ships floor-ready with standardized <strong>PremioModder Fashion House</strong> branding: ID-badge barcode hangtags (<em>SS Apparel of Premio Modder</em>), interior woven neck/collection labels (<em>Finer's Collection by Premio Modder</em>), and uniform poly-bag SKU stickers for rapid back-of-house receiving.
+          </p>
+        </div>
+      </div>
+
+      <!-- SECTION 04: MARGIN PROJECTIONS -->
+      <div class="section-header">
+        <h2>04. Margin Projections &amp; Unit Economics</h2>
+        <span>Keystone Retail Target (50%–55% Store Margin)</span>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>SKU</th>
+            <th>Product</th>
+            <th>Landed COGS</th>
+            <th>Wholesale</th>
+            <th>MSRP</th>
+            <th>Brand WS Margin</th>
+            <th>Retailer Margin</th>
+            <th>Brand DTC Margin</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="num"><strong>PM-CAP-01</strong></td>
+            <td>6-Panel Trucker Cap</td>
+            <td class="num">$[14.00]</td>
+            <td class="num">$[32.00]</td>
+            <td class="num">$[68.00]</td>
+            <td class="num">56.3%</td>
+            <td class="num"><strong>52.9%</strong></td>
+            <td class="num">79.4%</td>
+          </tr>
+          <tr>
+            <td class="num"><strong>PM-TOP-01</strong></td>
+            <td>Black Distressed "E" Top</td>
+            <td class="num">$[22.00]</td>
+            <td class="num">$[50.00]</td>
+            <td class="num">$[110.00]</td>
+            <td class="num">56.0%</td>
+            <td class="num"><strong>54.5%</strong></td>
+            <td class="num">80.0%</td>
+          </tr>
+          <tr>
+            <td class="num"><strong>PM-DNM-01</strong></td>
+            <td>Distressed Denim Jeans</td>
+            <td class="num">$[38.00]</td>
+            <td class="num">$[88.00]</td>
+            <td class="num">$[195.00]</td>
+            <td class="num">56.8%</td>
+            <td class="num"><strong>54.9%</strong></td>
+            <td class="num">80.5%</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Scenario (Per Capsule Drop)</th>
+            <th>Active Stockists</th>
+            <th>Wholesale Units</th>
+            <th>Est. Wholesale Rev.</th>
+            <th>Est. Brand Gross Profit</th>
+            <th>Est. Retail Sell-Through Value</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Conservative (Launch)</strong></td>
+            <td class="num">5 Stores</td>
+            <td class="num">150 Units</td>
+            <td class="num">$[8,500]</td>
+            <td class="num">$[4,800]</td>
+            <td class="num">$[18,650]</td>
+          </tr>
+          <tr>
+            <td><strong>Target (Quarter 2–3)</strong></td>
+            <td class="num">15 Stores</td>
+            <td class="num">450 Units</td>
+            <td class="num">$[25,500]</td>
+            <td class="num">$[14,400]</td>
+            <td class="num">$[55,950]</td>
+          </tr>
+          <tr>
+            <td><strong>Scale (Multi-City)</strong></td>
+            <td class="num">35 Stores</td>
+            <td class="num">1,200 Units</td>
+            <td class="num">$[68,000]</td>
+            <td class="num">$[38,400]</td>
+            <td class="num">$[149,200]</td>
+          </tr>
+        </tbody>
+      </table>
+      <p style="font-family: var(--font-mono); font-size: 10px; color: var(--ink-muted);">
+        * Bracketed figures represent illustrative keystone benchmarks (2.1x–2.2x retail multiplier) and may be updated with finalized factory quotes.
+      </p>
+    </div>
+
+    <footer class="page-footer">
+      <span>PremioModder Fashion House — Place Management &amp; Margins</span>
+      <span>premiomodderfashionhouse.com</span>
+    </footer>
+  </section>
+
+  <!-- =========================================================
+       PAGE 4: 05 TECHNICAL PRODUCTION SHEETS
+  ========================================================== -->
+  <section class="page">
+    <div>
+      <header class="header-grid">
+        <div class="logo-box">PM</div>
+        <div class="brand-title-box">
+          <h1>PremioModder Fashion House</h1>
+          <div class="tagline">APPENDIX — FACTORY TECHNICAL PRODUCTION SHEETS</div>
+          <div class="links">premiomodderfashionhouse.com &nbsp;|&nbsp; instagram.com/collection_lss</div>
+        </div>
+        <div class="page-meta">
+          <span>DOSSIER</span>
+          <span>PAGE 4 OF 4</span>
+        </div>
+      </header>
+
+      <div class="section-header">
+        <h2>05. Technical Production Sheets</h2>
+        <span>Verified Manufacturing Prints</span>
+      </div>
+
+      <div class="techpack-grid">
+        <article class="techpack-card">
+          <div class="techpack-img-wrap">
+            <img src="images/techpack-top.jpg" alt="Production Sheet — PM-TOP-01 Black Distressed E Top" onerror="this.style.display='none'" />
+            <span class="img-placeholder-note">Place: images/techpack-top.jpg</span>
+          </div>
+          <div class="techpack-caption">
+            <div class="cap-title">PM-TOP-01 — Black Distressed "E" Top</div>
+            <p>Heavyweight matte black cotton jersey (71 cm H × 56 cm W). Physical appliqué "E" chest artwork (16 cm H × 19 cm W) with tape-style trim and red accent. Strictly non-DTG.</p>
+          </div>
+        </article>
+
+        <article class="techpack-card">
+          <div class="techpack-img-wrap">
+            <img src="images/techpack-denim.jpg" alt="Production Sheet — PM-DNM-01 Distressed Denim Jeans" onerror="this.style.display='none'" />
+            <span class="img-placeholder-note">Place: images/techpack-denim.jpg</span>
+          </div>
+          <div class="techpack-caption">
+            <div class="cap-title">PM-DNM-01 — Distressed Denim Jeans</div>
+            <p>Washed light-blue 5-pocket cotton denim (Leg Length 29 cm / Hip Width 44 cm). Bleached knee rip, vertical stenciled black graphic, physical black back-pocket patch, and raw frayed hems.</p>
+          </div>
+        </article>
+      </div>
+
+      <!-- Next Steps / Buyer Contact Box -->
+      <div class="stitched-box" style="margin-top: 8px;">
+        <div class="stitched-inner" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap;">
+          <div>
+            <div class="label-tag">Wholesale Inquiries &amp; Sample Requests</div>
+            <p style="font-size: 12px; margin-bottom: 0;">
+              To request physical swatch cards, sample garments, or a tailored wholesale line sheet for your store, contact PremioModder Fashion House directly.
+            </p>
+          </div>
+          <div style="font-family: var(--font-mono); font-size: 11px; text-align: right;">
+            <div><strong>WEB:</strong> premiomodderfashionhouse.com</div>
+            <div><strong>IG:</strong> @collection_lss</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="page-footer">
+      <span>PremioModder Fashion House — Technical Appendix</span>
+      <span>premiomodderfashionhouse.com</span>
+    </footer>
+  </section>
+
+</body>
+</html>
